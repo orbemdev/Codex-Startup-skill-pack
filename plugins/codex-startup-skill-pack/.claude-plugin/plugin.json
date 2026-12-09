@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "codex-startup-skill-pack",
   "displayName": "Codex Startup Skill Pack",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "A reusable development workflow for discovery, planning, TDD, debugging, verification, review, frontend design, and product interrogation.",
   "author": {
     "name": "orbemdev"

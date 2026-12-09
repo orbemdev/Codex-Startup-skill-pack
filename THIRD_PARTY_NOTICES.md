@@ -2,7 +2,7 @@
 
 ## Superpowers
 
-The following bundled skills come from [obra/superpowers](https://github.com/obra/superpowers):
+The following bundled skills come from [obra/superpowers](https://github.com/obra/superpowers), version 7.0.2:
 
 `using-superpowers`, `brainstorming`, `writing-plans`, `executing-plans`, `dispatching-parallel-agents`, `subagent-driven-development`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`, `receiving-code-review`, `using-git-worktrees`, `finishing-a-development-branch`, and `writing-skills`.
 
